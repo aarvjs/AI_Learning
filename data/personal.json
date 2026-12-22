@@ -1,0 +1,173 @@
+
+[
+  {
+    "category": "personal",
+    "title": "Personal Profile",
+    "content": "My name is Arvind Kumar Yadav. I am from Kanpur, Uttar Pradesh, India. I am a software developer interested in full-stack development, mobile applications, AI engineering and building practical technology products."
+  },
+  {
+    "category": "contact",
+    "title": "Contact Information",
+    "content": "My email address is arvindyadav70075@gmail.com. My phone number is +91-9140130314. My location is Kanpur, Uttar Pradesh, India."
+  },
+  {
+    "category": "professional_profiles",
+    "title": "Professional Links",
+    "content": "My LinkedIn profile is https://www.linkedin.com/in/arvind-yadav002/. My portfolio website is https://aarvjs.github.io/portfolio/. My GitHub profile URL needs to be added."
+  },
+  {
+    "category": "education",
+    "title": "Education",
+    "content": "I completed my Bachelor of Computer Applications (BCA) from Allenhouse Business School, Kanpur, Uttar Pradesh. My education period was 2023 to 2026. My degree is BCA, not BCA Computer Science."
+  },
+  {
+    "category": "current_experience",
+    "title": "Software Developer at Webguard Info Solutions",
+    "content": "I joined Webguard Info Solutions in Kanpur as a Software Developer on 21 July 2026. I work on software development and company projects. My work involves building and developing software applications."
+  },
+  {
+    "category": "experience",
+    "title": "Full Stack Developer Intern at Cognify Technology",
+    "content": "I worked remotely as a Full Stack Developer Intern at Cognify Technology from 19 December 2025 to 19 January 2026. My resume describes work involving reusable React components, REST API development, MySQL integration, code splitting and lazy loading."
+  },
+  {
+    "category": "experience",
+    "title": "Mobile App Developer Intern at Cosine Theta",
+    "content": "I worked remotely as a Mobile App Developer Intern at Cosine Theta, Kenya, from 10 June 2025 to 25 July 2025. My work included React Native mobile modules, Supabase authentication, real-time database integration and bug fixing."
+  },
+  {
+    "category": "experience",
+    "title": "Web Development Trainer",
+    "content": "I have experience teaching web development to students online, including international students. I have taught HTML, CSS, JavaScript and React. My teaching experience includes beginner-friendly explanations, practical coding and project-based learning."
+  },
+  {
+    "category": "skills",
+    "title": "Frontend Development Skills",
+    "content": "My frontend development skills include HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS and Bootstrap. I prefer JavaScript for Next.js development and have experience with Next.js App Router."
+  },
+  {
+    "category": "skills",
+    "title": "Backend and Database Skills",
+    "content": "My backend development skills include Node.js and Express.js. I have worked with MySQL, Firebase, Supabase and Appwrite basics. I understand REST APIs, authentication and database integration."
+  },
+  {
+    "category": "skills",
+    "title": "Mobile Application Development",
+    "content": "My mobile development experience includes React Native CLI and Flutter with Dart. I also have experience with Java and XML for Android development. I work with mobile application interfaces, APIs, authentication and Firebase integration."
+  },
+  {
+    "category": "skills",
+    "title": "Blockchain and Web3",
+    "content": "I have explored blockchain and Web3 development using Solidity, Ethereum, Truffle, Web3.js and MetaMask. I have worked on blockchain-based application concepts and smart contracts."
+  },
+  {
+    "category": "skills",
+    "title": "DevOps and Development Tools",
+    "content": "My tools and technologies include Git, GitHub, Docker, AWS services such as EC2, S3 and Lambda, Terraform and Kubernetes. I also have experience with deployment platforms such as Vercel and Netlify."
+  },
+  {
+    "category": "ai_learning",
+    "title": "AI Engineering Learning",
+    "content": "I am learning AI engineering with a focus on Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), MCP, AI agents, embeddings, vector databases and AI-powered applications. I am experimenting with Groq APIs, GPT-OSS models, Ollama, Qdrant and Python-based LLM integrations."
+  },
+  {
+    "category": "project",
+    "title": "Blockchain Supply Chain Tracking",
+    "content": "I developed a blockchain-based supply chain tracking project using Solidity, smart contracts, Web3.js and MetaMask. The project focuses on transparent product tracking, stakeholder verification, immutable records and traceability from farmers to end consumers."
+  },
+  {
+    "category": "project",
+    "title": "Online Course Platform",
+    "content": "I worked on a full-stack online course platform available at https://ushitsolutions.com. The platform includes course listings, user authentication, responsive interfaces and a course management dashboard."
+  },
+  {
+    "category": "project",
+    "title": "FacultyJobs Recruitment Platform",
+    "content": "I worked on the FacultyJobs recruitment platform, contributing to frontend development and backend API integration. The project focuses on recruitment and job-related workflows."
+  },
+  {
+    "category": "project",
+    "title": "Food Delivery Application",
+    "content": "I have developed a food delivery application using Flutter, Firebase and a Next.js administration panel. The application includes customer ordering, branch management, admin workflows, QR-based table ordering and Razorpay payment integration."
+  },
+  {
+    "category": "project",
+    "title": "Healthy Paws Pet Clinic",
+    "content": "I have worked on Healthy Paws Pet Clinic, a pet-care management application using Flutter, Firebase and Next.js. It includes customer, doctor, admin and super-admin workflows, pet clinic services and membership management."
+  },
+  {
+    "category": "project",
+    "title": "The Salon Times",
+    "content": "I have worked on The Salon Times, a salon management and booking application built using Flutter, Firebase and Next.js. It supports customer, partner and branch manager workflows, appointment booking and home-service functionality."
+  },
+  {
+    "category": "project",
+    "title": "RentasBuddy and KoPartner",
+    "content": "I have worked on RentasBuddy and KoPartner, a service-provider platform involving customer and provider workflows, provider verification, services, bookings, withdrawals and administration."
+  },
+  {
+    "category": "achievements",
+    "title": "Inter-College Hackathon Winner",
+    "content": "I won an inter-college hackathon. I led a team of four to deliver a working prototype within 24 hours and secured first place among 15 competing groups."
+  },
+  {
+    "category": "achievements",
+    "title": "IDEATE 2025",
+    "content": "I achieved Second Runner-up at IDEATE 2025. I was the first BCA student from my institution to reach the national finals, competing against teams from other colleges."
+  },
+  {
+    "category": "achievements",
+    "title": "C Graphics Competition",
+    "content": "I achieved First Runner-up in a C Graphics Competition, demonstrating programming and algorithmic skills."
+  },
+  {
+    "category": "achievements",
+    "title": "CSJMU Hackathon 2026",
+    "content": "I achieved Runner-up position at the CSJMU Hackathon 2026."
+  },
+  {
+    "category": "achievements",
+    "title": "SIH Internal Hackathon",
+    "content": "I led a team working on an agriculture and blockchain-related project at the Smart India Hackathon internal selection and achieved Second Runner-up."
+  },
+  {
+    "category": "achievements",
+    "title": "Water Conservation Game",
+    "content": "I won a Water Conservation Game competition."
+  },
+  {
+    "category": "leadership",
+    "title": "Indian Data Club President",
+    "content": "I served as President of the Indian Data Club at Allenhouse Business School. My responsibilities included supporting technical activities, organizing technology events, mentoring students and encouraging participation in development and technology."
+  },
+  {
+    "category": "experience_summary",
+    "title": "Software Development Experience",
+    "content": "I have worked across full-stack web development, frontend development, backend API integration, mobile application development, blockchain projects and web development training. I have built more than 30 individual projects and contributed to around 50 projects overall."
+  },
+  {
+    "category": "career_goals",
+    "title": "Career Goals",
+    "content": "My career goal is to grow as a Software Developer and move toward AI Engineering, especially AI application development, LLM integration, RAG systems, MCP, vector databases and AI agents. I am interested in building real-world AI products rather than focusing only on machine learning research."
+  },
+  {
+    "category": "interests",
+    "title": "Technical Interests",
+    "content": "My interests include software engineering, JavaScript, React, Next.js, Flutter, AI applications, LLMs, developer tools, blockchain, cloud technologies, teaching programming and creating practical technical tutorials."
+  },
+  {
+    "category": "content_creation",
+    "title": "DevExposed YouTube Channel",
+    "content": "I create technical educational content under the DevExposed brand. My topics include JavaScript, programming, Linux, Kali Linux, AI tools, LLMs, Groq API, RAG, vector databases and developer tutorials. I prefer practical demonstrations and clear explanations."
+  },
+  {
+    "category": "business",
+    "title": "A Cube Technology",
+    "content": "I am involved in A Cube Technology, which focuses on websites, mobile applications, AI agents, automation, RAG and MCP training, SEO, DevOps, blockchain and digital product development."
+  },
+  {
+    "category": "work_preferences",
+    "title": "Development Preferences",
+    "content": "I prefer JavaScript over TypeScript for Next.js projects. I prefer production-ready code, feature-based project structures, clean UI, practical implementations and avoiding unnecessary demo or test files."
+  }
+]
